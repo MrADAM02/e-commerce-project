@@ -34,6 +34,34 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/cart': RouteRecordInfo<
+      '/cart',
+      '/cart',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/catalog': RouteRecordInfo<
+      '/catalog',
+      '/catalog',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/checkout': RouteRecordInfo<
+      '/checkout',
+      '/checkout',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/product/[id]': RouteRecordInfo<
+      '/product/[id]',
+      '/product/:id',
+      { id: ParamValue<true> },
+      { id: ParamValue<false> },
+      | never
+    >,
   }
 
   /**
@@ -50,6 +78,30 @@ declare module 'vue-router/auto-routes' {
     'src/pages/index.vue': {
       routes:
         | '/'
+      views:
+        | never
+    }
+    'src/pages/cart.vue': {
+      routes:
+        | '/cart'
+      views:
+        | never
+    }
+    'src/pages/catalog.vue': {
+      routes:
+        | '/catalog'
+      views:
+        | never
+    }
+    'src/pages/checkout.vue': {
+      routes:
+        | '/checkout'
+      views:
+        | never
+    }
+    'src/pages/product/[id].vue': {
+      routes:
+        | '/product/[id]'
       views:
         | never
     }
